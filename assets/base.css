@@ -151,3 +151,13 @@ dialog{border:0;padding:0;color:inherit;background:#fff;max-width:none;max-heigh
 .chead--red{background:var(--hb,#7d141c);color:#fff}.chead--red .crumbs,.chead--red .crumbs a,.chead--red .mute,.chead--red .lede,.chead--red h1{color:#fff}.chead--red .chips a{background:rgba(255,255,255,.94);color:var(--ink);border-color:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}.chead--red .chips a[aria-current],.chead--red .chips a:hover{background:#111;color:#fff}.chead--red .chead__ph img{object-position:50% 12%!important}
 .xm__t{padding-block:0 30px}@media(min-width:900px){.xm__t{padding-bottom:34px}.xm__p::after{background:linear-gradient(to top,rgba(58,7,16,.94) 2%,rgba(58,7,16,.55) 22%,transparent 44%)}}
 .tile img{object-position:50% 10%}
+/* the two stores: one clear choice, red is ours, black is the Marketplace */
+.world .wrap{min-height:40px;align-items:center}.world__note{display:flex;font-size:14px}.world__note span:nth-child(n+2){display:none}.world .lang{padding-inline:4px}
+.stores{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-block:12px 4px}.store{display:grid;gap:2px;align-content:center;justify-items:center;text-align:center;min-height:68px;padding:10px 14px;border-radius:8px;color:#fff;transition:background .2s,color .2s}.store--label{background:#a81225}.store--market{background:#111}.store b{font:800 clamp(19px,1.9vw,25px)/1.15 var(--display);font-stretch:84%}[dir=rtl] .store b{font-stretch:100%}.store span{font-size:15px;line-height:1.3}
+.stores--in .store:not([aria-current]){background:#fff;box-shadow:inset 0 0 0 1.5px currentColor}.stores--in .store--label:not([aria-current]){color:#a81225}.stores--in .store--market:not([aria-current]){color:#111}
+@media(hover:hover){.store--label:hover,.stores--in .store--label:not([aria-current]):hover{background:#860c1b;color:#fff}.store--market:hover,.stores--in .store--market:not([aria-current]):hover{background:#333;color:#fff}}
+@media(min-width:750px){.world__note span:nth-child(n+2){display:inline}}@media(max-width:749px){.store{padding:10px 8px}.store span{font-size:14px}}
+.pill--market{background:#111;color:#fff;border-color:#111}
+.stores{padding-block:40px 0}.stores-home .stores{padding-block:28px 0;gap:var(--grid-gap)}.stores-home .store{min-height:clamp(96px,10vw,150px);gap:6px}.stores-home .store b{font-size:clamp(22px,3.2vw,44px)}.stores-home .store span{font-size:clamp(14px,1.25vw,18px)}
+.stores+*{margin-top:0}
+.shopify-section>.stores,.stores{padding-bottom:18px}.stores-home .stores{padding-bottom:0}
