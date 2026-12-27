@@ -115,3 +115,8 @@ dialog{border:0;padding:0;color:inherit;background:#fff;max-width:none;max-heigh
 
 /* room under the lights on inner pages */
 .pagehd{padding-top:52px}@media(max-width:749px){.world .lang{padding-inline:0}.world__tabs a{padding:0 12px}}
+
+/* smaller product photos */
+.row{grid-auto-columns:min(44vw,210px)}
+@media(max-width:999px){.gal{grid-auto-columns:76%!important}}
+@media(min-width:1000px){.grid:not(.grid--3){grid-template-columns:repeat(5,minmax(0,1fr))}.row{grid-auto-columns:calc((100% - 4*var(--grid-gap))/5)}.pdp{grid-template-columns:minmax(0,430px) minmax(0,640px);justify-content:start;gap:72px}.galw{grid-template-columns:60px minmax(0,1fr)}.thumbs{max-height:470px}.thumbs img{width:46px;height:62px}}
